@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\db.mytraining\db.mytraining.csproj" />
+    <ProjectReference Include="..\model.mytraining\model.mytraining.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+
+    <PackageId>component.exception</PackageId>
+    <Description>Exception Handler Component</Description>
+    <Authors>Softweb Team</Authors>
+    <PackageTags>exception handler</PackageTags>
+    <PackageProjectUrl>https://oms.softwebsolutions.com</PackageProjectUrl>
+    <Version>6.0</Version>
+    <Company>Softweb Solutions</Company>
+    <RepositoryUrl>https://github.com/softweb/sw-ms-oms-3-api</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>

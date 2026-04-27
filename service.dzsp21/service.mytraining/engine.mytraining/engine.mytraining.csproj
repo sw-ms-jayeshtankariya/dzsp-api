@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="12.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\component.authentication\component.authentication.csproj" />
+    <ProjectReference Include="..\..\component.common.model\component.common.model.csproj" />
+    <ProjectReference Include="..\..\component.communication\component.communication.csproj" />
+    <ProjectReference Include="..\..\component.exception\component.exception.csproj" />
+    <ProjectReference Include="..\..\component.sessiontoken\component.sessiontoken.csproj" />
+    <ProjectReference Include="..\access.mytraining\access.mytraining.csproj" />
+    <ProjectReference Include="..\model.mytraining\model.mytraining.csproj" />
+  </ItemGroup>
+  
+</Project>

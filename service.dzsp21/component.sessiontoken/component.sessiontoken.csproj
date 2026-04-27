@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+
+    <PackageId>component.sessiontoken</PackageId>
+    <Description>Session Token Component</Description>
+    <Authors>Softweb Team</Authors>
+    <PackageTags>session token</PackageTags>
+    <PackageProjectUrl>https://oms.softwebsolutions.com</PackageProjectUrl>
+    <Version>6.0</Version>
+    <Company>Softweb Solutions</Company>
+    <RepositoryUrl>https://github.com/softweb/sw-ms-oms-3-api</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\component.common.model\component.common.model.csproj" />
+  </ItemGroup>
+
+</Project>

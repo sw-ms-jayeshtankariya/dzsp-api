@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\component.repository\component.repository.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Sprint-1\Script\" />
+    <Folder Include="Sprint-1\SP\" />
+    <Folder Include="Sprint-1\View\" />
+    <Folder Include="Sprint-8\tracking\trigger\" />
+  </ItemGroup>
+</Project>

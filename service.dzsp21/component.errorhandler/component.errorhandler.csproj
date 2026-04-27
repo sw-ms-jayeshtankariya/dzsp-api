@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+
+    <PackageId>component.errorhandler</PackageId>
+    <Description>Error Handler Component</Description>
+    <Authors>Softweb Team</Authors>
+    <PackageTags>error handler</PackageTags>
+    <PackageProjectUrl>https://oms.softwebsolutions.com</PackageProjectUrl>
+    <Version>6.0</Version>
+    <Company>Softweb Solutions</Company>
+    <RepositoryUrl>https://github.com/softweb/sw-ms-oms-3-api</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.2.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\component.common.model\component.common.model.csproj" />
+    <ProjectReference Include="..\component.exception\component.exception.csproj" />
+    <ProjectReference Include="..\component.logger\component.logger.csproj" />
+  </ItemGroup>
+
+</Project>

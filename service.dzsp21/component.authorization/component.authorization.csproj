@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+
+    <PackageId>component.authorization</PackageId>
+    <Description>Authorization Component</Description>
+    <Authors>Softweb Team</Authors>
+    <PackageTags>authorization</PackageTags>    
+    <Version>6.0</Version>
+    <Company>Softweb Solutions</Company>    
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="policy\**" />
+    <EmbeddedResource Remove="policy\**" />
+    <None Remove="policy\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="PolicyContainerFactory.cs" />
+    <Compile Remove="Resolver.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\component.helper\component.helper.csproj" />
+    <ProjectReference Include="..\component.sessiontoken\component.sessiontoken.csproj" />
+  </ItemGroup>
+
+</Project>

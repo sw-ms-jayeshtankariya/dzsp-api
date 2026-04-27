@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Data\EmployeeRoleData.cs~RF1d4afa4.TMP" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\db.portal\db.portal.csproj" />
+    <ProjectReference Include="..\model.portal\model.portal.csproj" />
+  </ItemGroup>
+</Project>

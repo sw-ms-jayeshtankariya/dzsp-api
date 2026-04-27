@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+
+    <PackageId>component.repository</PackageId>
+    <Description>Repository Component</Description>
+    <Authors>Softweb Team</Authors>
+    <PackageTags>repository</PackageTags>
+    <PackageProjectUrl>https://oms.softwebsolutions.com</PackageProjectUrl>
+    <Version>6.0</Version>
+    <Company>Softweb Solutions</Company>
+    <RepositoryUrl>https://github.com/softweb/sw-ms-oms-3-api</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="12.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="7.0.1" />
+    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="3.21.100" />
+  </ItemGroup>
+
+  <ItemGroup>    
+    <ProjectReference Include="..\component.common.model\component.common.model.csproj" />    
+    <ProjectReference Include="..\component.exception\component.exception.csproj" />    
+    <ProjectReference Include="..\component.helper\component.helper.csproj" />    
+    <ProjectReference Include="..\component.logger\component.logger.csproj" />    
+    <ProjectReference Include="..\component.sessiontoken\component.sessiontoken.csproj" />
+  </ItemGroup>
+
+</Project>

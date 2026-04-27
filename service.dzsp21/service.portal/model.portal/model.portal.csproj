@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\component.common.model\component.common.model.csproj" />
+    <ProjectReference Include="..\..\component.helper\component.helper.csproj" />
+  </ItemGroup>
+
+</Project>
